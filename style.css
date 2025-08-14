@@ -1,0 +1,160 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f9;
+}
+
+nav {
+  background: #222;
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin-right: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a.active {
+  color: yellow;
+  text-decoration: underline;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+header {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Book Images Gallery */
+.book-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px;
+}
+
+.book-gallery img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Book List Page */
+#search {
+  padding: 8px;
+  margin: 15px;
+  width: 200px;
+}
+
+#bookList {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+#bookList li {
+  padding: 8px;
+  background: white;
+  margin: 5px auto;
+  width: 50%;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Book Gallery (Same as About Page Style) */
+.book-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px;
+  flex-wrap: nowrap; /* Keep in one row */
+}
+
+.book-gallery a {
+  display: block;
+  transition: transform 0.3s;
+}
+
+.book-gallery img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.book-gallery a:hover {
+  transform: scale(1.05);
+}
+
+
+/* Contact Form */
+form {
+  max-width: 400px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+form input, form textarea, form button {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+form button {
+  background: #222;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #444;
+}
+
+.quotes {
+  background: #333;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+  font-style: italic;
+  font-size: 18px;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeQuote 1s ease-in-out;
+}
+
+@keyframes fadeQuote {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .quotes {
+    font-size: 16px;
+    padding: 20px;
+  }
+}
+

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BooksKey - Contact</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/207114.png">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="index.html">About</a></li>
+      <li><a href="books.html">Book List</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+  <h1>Suggest a Book</h1>
+  <p>Have a favorite book you think others should read? Let us know below!</p>
+</header>
+
+<!-- Contact Form -->
+<form id="contactForm">
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="email" name="email" placeholder="Your Email" required>
+  <input type="text" name="book" placeholder="Book Title" required>
+  <textarea name="message" placeholder="Why do you recommend it?" required></textarea>
+  <button type="submit">Send</button>
+</form>
+
+<!-- EmailJS Library -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+<script>
+  (function(){
+      // Initialize EmailJS with your Public Key
+      emailjs.init("ihf3JE47DJ3905mrO");
+  })();
+
+  // Handle form submission
+  document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      emailjs.sendForm("service_t4ky1bz", "template_hunhgfi", this)
+        .then(() => {
+            alert("✅ Thank you! Your recommendation has been sent.");
+            this.reset();
+        }, (error) => {
+            alert("❌ Oops! Something went wrong.");
+            console.error("EmailJS Error:", error);
+        });
+  });
+</script>
+
+  <script src="script.js"></script>
+</body>
+</html>
